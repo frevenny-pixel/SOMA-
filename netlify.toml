@@ -1,0 +1,11 @@
+[build]
+  command = ""
+  publish = "."
+
+[build.environment]
+  # Nenhuma variável de ambiente necessária
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
